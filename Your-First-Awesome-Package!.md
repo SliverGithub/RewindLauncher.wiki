@@ -43,5 +43,5 @@ The content of the prompt that you set can be updated with `prompt_text()`. It t
 
 After that you just call `prompt_finished(true)` to enable the close button and `prompt_wait()`
 
-##Part 5 Updating
+## Part 5 Updating
 If you want to create updates to auto install after opening the app, you have to add a `update` parameter in the meta with a link to a update.yaml file somewhere on the internet. The file should hold `version` and `package` parameters, with `version` being the version of the package linked in `package`, and `package` holding the link to the updated package file. You can hold the files themselves on a github repo, or a private server (altho that is a security concern) for the user.
