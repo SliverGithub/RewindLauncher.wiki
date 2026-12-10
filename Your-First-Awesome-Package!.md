@@ -40,3 +40,5 @@ The average script file should do a few things. It should first call the `prompt
 Next the prompt should be populated with steps. This is what `prompt_steps()` is for. It takes a vector of strings(`({"String One". "String Two"})`) and each step gets it's own number dictated by the order in the vector. Use these steps as a indicator of progress to the user (obviously). Each step gets it's own state. There are 4, not starter (handled by the launcher), running, done and failed (handled by the script). You call each step separately, with `prompt_step()` with it step number (starts with 1!) and status in string. The strings are `"running"`, `"done"` and `"failed"`.
 
 The content of the prompt that you set can be updated with `prompt_text()`. It takes one string and changes the text on top of the checklist. The recommended function of the text is something that needs the user's attention, like "Patch Failed" or "Patch Success", but you don't have to limit yourself to just sending Patch notifications.
+
+After that you just call `prompt_finished(true)` to enable the close button and `prompt_wait()`
